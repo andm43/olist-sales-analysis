@@ -1,0 +1,28 @@
+{
+  "name": "Olist Cyan 30",
+  "dataColors": ["#0E8FB0", "#B7C0C7", "#D9622B", "#5FB8D0", "#6B7780", "#0A5F78", "#E8A33D", "#8A9AA5"],
+  "background": "#FCFCFD",
+  "foreground": "#0B1F2A",
+  "tableAccent": "#0E8FB0",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#0B1F2A"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 12, "color": "#5A6872"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 30, "color": "#0B1F2A"},
+    "header": {"fontFace": "Segoe UI", "fontSize": 12, "color": "#5A6872"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{"show": true, "color": {"solid": {"color": "#FCFCFD"}}, "transparency": 0}],
+        "border": [{"show": false}],
+        "title": [{"show": true, "fontColor": {"solid": {"color": "#0B1F2A"}}, "fontSize": 14, "fontFamily": "Segoe UI Semibold"}],
+        "subTitle": [{"show": false}]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#EEF0F2"}}, "transparency": 0}]
+      }
+    }
+  }
+}
