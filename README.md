@@ -39,6 +39,10 @@ The report also has a phone layout for the Power BI mobile app. It stacks the sa
 2. **Invest in retention after the first purchase.** With only 3% repeat customers, follow-up offers, loyalty points or review-based reminders leave a lot of room to grow.
 3. **Prepare capacity before the November peak.** Order volume jumped about 1.6x in one month, which is when delivery delays are most likely.
 
+## Next step: predicting late deliveries
+
+A low review arrives after the order is already late. In a follow-up project, [Olist Late Delivery Prediction](https://github.com/andm43/olist-late-delivery), I test whether late orders can be spotted when the customer places them. It uses PostgreSQL, scikit-learn and a Streamlit dashboard.
+
 ## Business questions
 
 1. How does revenue change month by month, and when is the peak?
@@ -127,5 +131,9 @@ Dashboard juga punya tampilan khusus ponsel untuk aplikasi Power BI mobile.
 1. Perbaiki estimasi dan logistik di negara bagian dengan tingkat keterlambatan tinggi, seperti Alagoas (23,9%) dan Maranhao (19,7%).
 2. Fokus mempertahankan pelanggan setelah pembelian pertama, misalnya lewat penawaran lanjutan atau program poin, karena pelanggan yang kembali baru 3%.
 3. Siapkan kapasitas pengiriman sebelum puncak November, saat volume pesanan naik sekitar 1,6 kali dalam sebulan.
+
+### Proyek lanjutan
+
+Ulasan buruk baru masuk setelah pesanan terlambat. Di proyek [Prediksi Keterlambatan Olist](https://github.com/andm43/olist-late-delivery), saya menguji apakah risiko terlambat bisa diketahui sejak pesanan dibuat.
 
 Detail teknis (query SQL, rumus DAX, dan cara menjalankan ulang) ada di versi bahasa Inggris di atas.
