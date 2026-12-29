@@ -41,7 +41,7 @@ The report also has a phone layout for the Power BI mobile app. It stacks the sa
 
 ## Next step: predicting late deliveries
 
-A low review arrives after the order is already late. In a follow-up project, [Olist Late Delivery Prediction](https://github.com/andm43/olist-late-delivery), I test whether late orders can be spotted when the customer places them. It uses PostgreSQL, scikit-learn and a Streamlit dashboard.
+A low review arrives after the order is already late. In a follow-up project, [Olist Late Delivery Prediction](https://github.com/andm43/olist-late-delivery), I test whether late orders can be spotted when the customer places them. It uses PostgreSQL, scikit-learn and a [Streamlit dashboard](https://andm43-olist-late-delivery.streamlit.app).
 
 ## Business questions
 
